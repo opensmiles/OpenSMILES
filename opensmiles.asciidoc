@@ -1590,7 +1590,7 @@ Groups
 
 *Blue Obelisk*
 
-http://blueobelisk.sourceforge.net/[http://blueobelisk.sourceforge.net/]
+https://blueobelisk.github.io/[https://blueobelisk.github.io/]
 
 Documentation
 ~~~~~~~~~~~~~
@@ -1630,7 +1630,7 @@ http://openbabel.sourceforge.net/wiki/Main_Page[http://openbabel.sourceforge.net
 
 *The Chemistry Development Kit*
 
-http://cdk.sourceforge.net/[http://cdk.sourceforge.net/]
+https://cdk.github.io/[https://cdk.github.io/]
 
 *Marvin*
 
