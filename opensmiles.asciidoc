@@ -849,9 +849,9 @@ These symbols always come in pairs, and indicate cis or trans with a visual "sam
 [options="header",frame="topbot",grid="rows",width="90%",cols="2,1,4"]
 |========================================================================================================================
 | Depiction                                     | SMILES            | Name
-.2+| image:depict/trans-difluoroethene.gif[]    | `F/C=C/F`      .2+| trans-difluoroethane *(both SMILES are equivalent)*
+.2+| image:depict/trans-difluoroethene.gif[]    | `F/C=C/F`      .2+| trans-1,2-difluoroethene *(both SMILES are equivalent)*
 |                                                 `F\C=C\F`
-.2+| image:depict/cis-difluoroethene.gif[]      | `F\C=C/F`      .2+| cis-difluoroethane *(both SMILES are equivalent)*
+.2+| image:depict/cis-difluoroethene.gif[]      | `F\C=C/F`      .2+| cis-1,2-difluoroethene *(both SMILES are equivalent)*
 |                                                 `F/C=C\F`
 |========================================================================================================================
 
@@ -864,9 +864,9 @@ This notation can be confusing when parentheses follow one of the alkene carbons
 [options="header",frame="topbot",grid="rows",width="40%"]
 |===========================================
 | SMILES              | Name
-| `F/C=C/F`        .2+| trans-difluoroethane
+| `F/C=C/F`        .2+| trans-1,2-difluoroethene
 | `C(\F)=C/F`
-| `F\C=C/F`        .2+| cis-difluoroethane
+| `F\C=C/F`        .2+| cis-1,2-difluoroethene
 | `C(/F)=C/F`
 |===========================================
 
